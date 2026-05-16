@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "entries": {
+    "data/product.css": {
+      "first": "2026-05-16T08:37:24Z",
+      "last": "2026-05-16T08:37:24Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "outscope"
+    }
+  }
+}

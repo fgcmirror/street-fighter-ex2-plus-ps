@@ -1,0 +1,25 @@
+{
+  "slug": "street-fighter-ex2-plus-ps",
+  "title": "Street Fighter EX2 Plus (PS)",
+  "category": "official-game",
+  "original_url": "http://www.arika.co.jp/product/ex2_plus/index.html",
+  "original_host": "www.arika.co.jp",
+  "original_scope": "/product/ex2_plus/",
+  "capture_mode": "wayback",
+  "primary_snapshot": "20140702124412",
+  "primary_snapshot_url": "https://web.archive.org/web/20140702124412id_/http://www.arika.co.jp/product/ex2_plus/index.html",
+  "live_fetched_at": null,
+  "complementary_snapshots": [
+    {
+      "ts": "20020223232037",
+      "asset": "data/main.css"
+    }
+  ],
+  "missing_assets": [
+    "data/product.css"
+  ],
+  "captured_at": "2026-05-16T08:35:18.790010Z",
+  "tool": "wget",
+  "scope_notes": "",
+  "notes": ""
+}

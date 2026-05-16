@@ -1,0 +1,74 @@
+--2026-05-16 05:35:05--  https://web.archive.org/web/20140702124412id_/http://www.arika.co.jp/product/ex2_plus/index.html
+Resolving web.archive.org (web.archive.org)... 207.241.237.3
+Connecting to web.archive.org (web.archive.org)|207.241.237.3|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 4162 (4.1K) [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex2-plus-ps/.cache/wget/web.archive.org/web/20140702124412id_/http:/www.arika.co.jp/product/ex2_plus/index.html’
+
+     0K ....                                                  100%  567M=0s
+
+2026-05-16 05:35:07 (567 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex2-plus-ps/.cache/wget/web.archive.org/web/20140702124412id_/http:/www.arika.co.jp/product/ex2_plus/index.html’ saved [4162/4162]
+
+--2026-05-16 05:35:07--  https://web.archive.org/web/20140702124412id_/http://www.arika.co.jp/data/product.css
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20140719171608id_/http://www.arika.co.jp/data/product.css [following]
+--2026-05-16 05:35:08--  https://web.archive.org/web/20140719171608id_/http://www.arika.co.jp/data/product.css
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 404 Not Found
+2026-05-16 05:35:08 ERROR 404: Not Found.
+
+--2026-05-16 05:35:09--  https://web.archive.org/web/20140702124412id_/http://www.arika.co.jp/data/main.css
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20140719181248id_/http://www.arika.co.jp/data/main.css [following]
+--2026-05-16 05:35:10--  https://web.archive.org/web/20140719181248id_/http://www.arika.co.jp/data/main.css
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 404 Not Found
+2026-05-16 05:35:10 ERROR 404: Not Found.
+
+--2026-05-16 05:35:11--  https://web.archive.org/web/20140702124412id_/http://www.arika.co.jp/product/ex2_plus/img/title2.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20140719225155id_/http://www.arika.co.jp/product/ex2_plus/img/title2.jpg [following]
+--2026-05-16 05:35:12--  https://web.archive.org/web/20140719225155id_/http://www.arika.co.jp/product/ex2_plus/img/title2.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 45008 (44K) [image/jpeg]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex2-plus-ps/.cache/wget/web.archive.org/web/20140702124412id_/http:/www.arika.co.jp/product/ex2_plus/img/title2.jpg’
+
+     0K .......... .......... .......... .......... ...       100%  236K=0.2s
+
+2026-05-16 05:35:12 (236 KB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex2-plus-ps/.cache/wget/web.archive.org/web/20140702124412id_/http:/www.arika.co.jp/product/ex2_plus/img/title2.jpg’ saved [45008/45008]
+
+--2026-05-16 05:35:13--  https://web.archive.org/web/20140702124412id_/http://www.arika.co.jp/product/ex2_plus/img/game01.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20140719215636id_/http://www.arika.co.jp/product/ex2_plus/img/game01.jpg [following]
+--2026-05-16 05:35:16--  https://web.archive.org/web/20140719215636id_/http://www.arika.co.jp/product/ex2_plus/img/game01.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 28376 (28K) [image/jpeg]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex2-plus-ps/.cache/wget/web.archive.org/web/20140702124412id_/http:/www.arika.co.jp/product/ex2_plus/img/game01.jpg’
+
+     0K .......... .......... .......                         100% 23.4M=0.001s
+
+2026-05-16 05:35:16 (23.4 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex2-plus-ps/.cache/wget/web.archive.org/web/20140702124412id_/http:/www.arika.co.jp/product/ex2_plus/img/game01.jpg’ saved [28376/28376]
+
+--2026-05-16 05:35:17--  https://web.archive.org/web/20140702124412id_/http://www.arika.co.jp/product/ex2_plus/img/game02.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 302 FOUND
+Location: https://web.archive.org/web/20140719233434id_/http://www.arika.co.jp/product/ex2_plus/img/game02.jpg [following]
+--2026-05-16 05:35:18--  https://web.archive.org/web/20140719233434id_/http://www.arika.co.jp/product/ex2_plus/img/game02.jpg
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 17891 (17K) [image/jpeg]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex2-plus-ps/.cache/wget/web.archive.org/web/20140702124412id_/http:/www.arika.co.jp/product/ex2_plus/img/game02.jpg’
+
+     0K .......... .......                                    100%  123M=0s
+
+2026-05-16 05:35:18 (123 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/street-fighter-ex2-plus-ps/.cache/wget/web.archive.org/web/20140702124412id_/http:/www.arika.co.jp/product/ex2_plus/img/game02.jpg’ saved [17891/17891]
+
+FINISHED --2026-05-16 05:35:18--
+Total wall clock time: 13s
+Downloaded: 4 files, 93K in 0.2s (496 KB/s)
