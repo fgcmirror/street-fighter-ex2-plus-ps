@@ -1,19 +1,16 @@
-2026-05-16 05:37:25 URL:http://localhost:51289/ [4860/4860] -> "localhost:51289/index.html.tmp.tmp" [1]
-http://localhost:51289/robots.txt:
-2026-05-16 05:37:25 ERROR 404: File not found.
-http://localhost:51289/data/product.css:
-Remote file does not exist -- broken link!!!
-2026-05-16 05:37:25 URL:http://localhost:51289/data/main.css [196/196] -> "localhost:51289/data/main.css.tmp.tmp" [1]
-2026-05-16 05:37:25 URL: http://localhost:51289/img/title2.jpg 200 OK
+2026-05-16 22:59:16 URL:http://localhost:49502/ [4860/4860] -> "localhost:49502/index.html.tmp.tmp" [1]
+http://localhost:49502/robots.txt:
+2026-05-16 22:59:16 ERROR 404: File not found.
+2026-05-16 22:59:16 URL:http://localhost:49502/data/product.css [164/164] -> "localhost:49502/data/product.css.tmp.tmp" [1]
+2026-05-16 22:59:16 URL:http://localhost:49502/data/main.css [196/196] -> "localhost:49502/data/main.css.tmp.tmp" [1]
+2026-05-16 22:59:16 URL: http://localhost:49502/img/title2.jpg 200 OK
 unlink: No such file or directory
-2026-05-16 05:37:25 URL: http://localhost:51289/img/game01.jpg 200 OK
+2026-05-16 22:59:16 URL: http://localhost:49502/img/game01.jpg 200 OK
 unlink: No such file or directory
-2026-05-16 05:37:25 URL: http://localhost:51289/img/game02.jpg 200 OK
+2026-05-16 22:59:16 URL: http://localhost:49502/img/game02.jpg 200 OK
 unlink: No such file or directory
-Found 1 broken link.
+Found no broken links.
 
-http://localhost:51289/data/product.css
-
-FINISHED --2026-05-16 05:37:25--
+FINISHED --2026-05-16 22:59:16--
 Total wall clock time: 0.02s
-Downloaded: 2 files, 4.9K in 0s (482 MB/s)
+Downloaded: 3 files, 5.1K in 0s (383 MB/s)

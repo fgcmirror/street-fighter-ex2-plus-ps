@@ -16,12 +16,12 @@ Live at <https://street-fighter-ex2-plus-ps.fgcmirror.com>.
 
 - **Primary snapshot**: `20140702124412` (2014-07-02 12:44 UTC) — [Wayback](https://web.archive.org/web/20140702124412id_/http://www.arika.co.jp/product/ex2_plus/index.html)
 - **Complementary snapshots** (used to fill missing assets):
+  - `20011206125512` (2001-12-06 12:55 UTC) — 1 asset(s)
   - `20020223232037` (2002-02-23 23:20 UTC) — 1 asset(s)
 
 ## Notes
 
-- 1 asset(s) could not be recovered from any Wayback snapshot:
-  - `data/product.css`
+_None._
 
 ## Contributing
 

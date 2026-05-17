@@ -13,11 +13,13 @@
     {
       "ts": "20020223232037",
       "asset": "data/main.css"
+    },
+    {
+      "ts": "20011206125512",
+      "asset": "data/product.css"
     }
   ],
-  "missing_assets": [
-    "data/product.css"
-  ],
+  "missing_assets": [],
   "captured_at": "2026-05-16T08:35:18.790010Z",
   "tool": "wget",
   "scope_notes": "",
